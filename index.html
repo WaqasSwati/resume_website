@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Muhammad Waqas | Academic & Research Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --secondary: #2563eb;
+      --text: #1f2937;
+      --light-text: #6b7280;
+      --bg: #f8fafc;
+      --accent: #dbeafe;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+      border-bottom: 5px solid var(--secondary);
+    }
+
+    .header-content h1 { font-size: 3rem; margin-bottom: 15px; font-weight: 800; }
+    .header-content p { font-size: 1.2rem; color: var(--accent); margin-bottom: 25px; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      max-width: 1000px;
+      margin: 0 auto;
+      gap: 15px;
+      font-size: 0.9rem;
+    }
+
+    .contact-grid a { color: white; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px; }
+    .contact-grid a:hover { color: var(--accent); }
+
+    .container { max-width: 1100px; margin: -40px auto 40px; padding: 0 20px; }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 1.75rem;
+      margin-bottom: 25px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-left: 5px solid var(--primary);
+      padding-left: 15px;
+    }
+
+    h3.section-sub { font-size: 1.2rem; color: var(--secondary); margin: 20px 0 10px; border-bottom: 1px solid #edf2f7; }
+
+    .entry { margin-bottom: 35px; }
+    .entry-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; }
+    .entry-title { font-size: 1.3rem; font-weight: 700; color: #111827; }
+    .entry-location { font-weight: 600; color: var(--secondary); }
+    .entry-date { background: var(--accent); color: var(--primary); padding: 4px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 700; }
+
+    ul { margin-top: 10px; margin-left: 20px; list-style-type: disc; }
+    li { margin-bottom: 8px; }
+
+    .skills-container { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .skill-box { background: var(--bg); padding: 15px; border-radius: 8px; border: 1px solid #e2e8f0; }
+    .skill-box b { color: var(--primary); display: block; margin-bottom: 5px; }
+
+    .pub-item { margin-bottom: 15px; padding-left: 15px; border-left: 2px solid #e2e8f0; }
+    .pub-item span { font-weight: 700; color: var(--primary); }
+
+    .training-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+    .ref-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+
+    footer { text-align: center; padding: 40px; color: var(--light-text); border-top: 1px solid #e2e8f0; }
+
+    @media (max-width: 768px) {
+      .entry-header { flex-direction: column; gap: 5px; }
+      .skills-container, .ref-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <h1>Muhammad Waqas, Ph.D.</h1>
+      <p>Specialist in Cloud Computing, Network Optimization & Discrete-Event Simulation</p>
+      <div class="contact-grid">
+        <a href="mailto:muhammad.waqas@unive.it"><i class="fas fa-envelope"></i> muhammad.waqas@unive.it</a>
+        <a href="tel:+391111111725"><i class="fas fa-phone"></i> +39 111 1111 111</a>
+        <a href="https://github.com/muhammadwaqas01"><i class="fab fa-github"></i> GitHub</a>
+        <a href="https://orcid.org/0000-0001-6489-2819"><i class="fab fa-orcid"></i> ORCID</a>
+        <a href="#"><i class="fas fa-map-marker-alt"></i> Venice, Italy / Islamabad, PK</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <section class="card">
+      <h2><i class="fas fa-id-card"></i> Professional Summary</h2>
+      <p>
+        Ph.D. in Computer Science with hands-on experience in developing simulation tools and mathematical modelling for hyperscale systems. Proven ability to design analytical systems, handle large datasets, and translate theoretical concepts into robust automated solutions. Motivated to collaborate in cross-functional teams to address complex real-world systems.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+      
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Ph.D. in Computer Science</div>
+          <div class="entry-date">2021 — 2025</div>
+        </div>
+        <div class="entry-location">Ca' Foscari University of Venice, Italy</div>
+        <p><strong>Thesis:</strong> <i>"Optimizing Cloud Computing Performance: Simulation of Finite-Capacity Multi-Server Queueing Systems"</i></p>
+        <ul>
+          <li><strong>Process Modeling:</strong> Designed an OMNeT++ discrete-event simulator to model finite capacity resource systems.</li>
+          <li><strong>Process Optimization:</strong> Implemented algorithms reducing waiting times by 34% and increasing resource utilization by 11%.</li>
+          <li><strong>Stakeholder Communication:</strong> Published results in peer-reviewed journals and presented at international conferences.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Masters in Software Engineering</div>
+          <div class="entry-date">2014 — 2017</div>
+        </div>
+        <div class="entry-location">COMSATS University, Islamabad, Pakistan</div>
+        <p><strong>Thesis:</strong> <i>"Analysis of Convergence Time in OSPF Routing Protocol Using Social Network Metrics"</i></p>
+        <ul>
+          <li><strong>Topology Analyzer:</strong> Developed a Java-based tool reducing OSPF convergence time by 22%.</li>
+          <li><strong>Router Optimization:</strong> Applied social network centrality metrics to optimize router placement.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><i class="fas fa-chalkboard-teacher"></i> Professional Experience</h2>
+      
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Assistant Professor</div>
+          <div class="entry-date">2026 — Present</div>
+        </div>
+        <div class="entry-location">GIK Institute of Engineering Sciences and Technology, Swabi</div>
+        <ul>
+          <li>Delivering courses: Web Engineering and Development Operations (DevOps).</li>
+          <li>Curriculum redesign for NCEAC accreditation, focusing on AI and modern trends.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Lecturer</div>
+          <div class="entry-date">2019 — 2021</div>
+        </div>
+        <div class="entry-location">University of Lahore, Islamabad</div>
+        <ul>
+          <li>Supervised 10+ final-year projects from requirements to delivery.</li>
+          <li>Taught Software Engineering, HCI, and Discrete Structures.</li>
+          <li>Led curriculum improvements for university accreditation.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Lecturer</div>
+          <div class="entry-date">2017 — 2019</div>
+        </div>
+        <div class="entry-location">IQRA National University, Peshawar</div>
+        <ul>
+          <li>Delivered courses: Formal Methods, Software Engineering, and Enterprise Systems.</li>
+          <li>Member of the Board of Studies; revised three course syllabi.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><i class="fas fa-code"></i> Technical Expertise</h2>
+      <div class="skills-container">
+        <div class="skill-box">
+          <b>Programming & Data</b>
+          Python, Java, C++, Python for Data Analysis
+        </div>
+        <div class="skill-box">
+          <b>Simulation & Modeling</b>
+          OMNeT++, CloudSim, MATLAB, NS-3
+        </div>
+        <div class="skill-box">
+          <b>Formal Methods</b>
+          Model Checking, Z Notation, System Verification
+        </div>
+        <div class="skill-box">
+          <b>Tools & DevOps</b>
+          Git, LaTeX, VS Code, Linux
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><i class="fas fa-book-open"></i> Publications</h2>
+      
+      <h3 class="section-sub">Peer Reviewed Journals</h3>
+      <div class="pub-item"><span>[1]</span> Sustainable Computing (Elsevier, 2022): Server temperature prediction using deep neural networks...</div>
+      <div class="pub-item"><span>[2]</span> Future Generation Computer Systems (Elsevier, 2019): Convergence time analysis of OSPF...</div>
+      
+      <h3 class="section-sub">Conferences & Submitted</h3>
+      <div class="pub-item"><span>[3]</span> ECMS 2024 (Krakow, Poland): Finite capacity multi-server job systems: A simulation study.</div>
+      <div class="pub-item"><span>[4]</span> Submitted 2025: "When killing jobs becomes good?" - Journal of Parallel & Distributed Computing.</div>
+    </section>
+
+    <section class="card">
+      <h2><i class="fas fa-certificate"></i> Additional Training</h2>
+      <div class="training-grid">
+        <div class="skill-box"><b>IBM</b> Data Analytics (Coursera)</div>
+        <div class="skill-box"><b>IBM</b> Cloud Computing (Coursera)</div>
+        <div class="skill-box"><b>NCEAC</b> Outcome Based Education</div>
+        <div class="skill-box"><b>UniVe</b> IP & Tech Transfer</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><i class="fas fa-users"></i> References</h2>
+      <div class="ref-grid">
+        <div>
+          <strong>Dr. Andrea Marin</strong><br>
+          Full Professor, Ca' Foscari University of Venice, Italy<br>
+          <a href="mailto:marin@unive.it" style="color:var(--secondary)">marin@unive.it</a>
+        </div>
+        <div>
+          <strong>Dr. Saif ur Rehman Malik</strong><br>
+          Assistant Professor, Trinity College Dublin, Ireland<br>
+          <a href="mailto:sumalik@tcd.ie" style="color:var(--secondary)">sumalik@tcd.ie</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>Dr. Muhammad Waqas &copy; 2026 | Venezia | Veneto, Italia</p>
+  </footer>
+
+</body>
+</html>
+
+```
